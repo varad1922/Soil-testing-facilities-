@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Soil Testing Facilities - Punjab & Maharashtra</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-seedling"></i>
+                    <h1>Soil Testing Directory</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#punjab" class="nav-link">Punjab</a>
+                    <a href="#maharashtra" class="nav-link">Maharashtra</a>
+                    <a href="#about" class="nav-link">About</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Government Soil Testing Facilities</h2>
+                    <p>Find comprehensive information about soil testing laboratories across Punjab and Maharashtra</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number" id="punjab-count">0</span>
+                            <span class="stat-label">Punjab Labs</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="maharashtra-count">0</span>
+                            <span class="stat-label">Maharashtra Labs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="punjab" class="state-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-map-marker-alt"></i> Punjab Soil Testing Facilities</h2>
+                    <p>Comprehensive list of government soil testing laboratories in Punjab</p>
+                </div>
+                
+                <div class="search-container">
+                    <input type="text" id="punjab-search" placeholder="Search Punjab facilities..." class="search-input">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+
+                <div class="facilities-grid" id="punjab-facilities">
+                    <!-- Punjab facilities will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section id="maharashtra" class="state-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-map-marker-alt"></i> Maharashtra Soil Testing Facilities</h2>
+                    <p>Complete directory of government soil testing laboratories in Maharashtra</p>
+                </div>
+                
+                <div class="search-container">
+                    <input type="text" id="maharashtra-search" placeholder="Search Maharashtra facilities..." class="search-input">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+
+                <div class="facilities-grid" id="maharashtra-facilities">
+                    <!-- Maharashtra facilities will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <h2>About Soil Testing</h2>
+                    <div class="about-grid">
+                        <div class="about-card">
+                            <i class="fas fa-flask"></i>
+                            <h3>Why Test Soil?</h3>
+                            <p>Soil testing helps determine nutrient levels, pH balance, and soil health to optimize crop yield and sustainable farming practices.</p>
+                        </div>
+                        <div class="about-card">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Benefits</h3>
+                            <p>Proper soil testing leads to better fertilizer management, cost savings, environmental protection, and improved agricultural productivity.</p>
+                        </div>
+                        <div class="about-card">
+                            <i class="fas fa-leaf"></i>
+                            <h3>Sustainability</h3>
+                            <p>Regular soil testing promotes sustainable agriculture by preventing over-fertilization and maintaining soil health for future generations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Soil Testing Directory</h3>
+                    <p>Your comprehensive guide to government soil testing facilities in Punjab and Maharashtra.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#punjab">Punjab Labs</a></li>
+                        <li><a href="#maharashtra">Maharashtra Labs</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>For updates and corrections, please contact your local agriculture department.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Soil Testing Directory. Information compiled from government sources.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
